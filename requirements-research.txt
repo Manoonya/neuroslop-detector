@@ -1,0 +1,12 @@
+-r requirements.txt
+transformers==4.57.1
+accelerate>=1.2,<2
+sentencepiece>=0.2,<0.3
+requests>=2.32,<3
+warcio>=1.7,<2
+trafilatura>=2.0,<3
+langdetect==1.0.9
+nbformat>=5.10,<6
+gdown>=5.2,<6
+# Use Kaggle's preinstalled CUDA build of torch (>=2.6).
+# For a fresh local environment: pip install 'torch>=2.6,<3'

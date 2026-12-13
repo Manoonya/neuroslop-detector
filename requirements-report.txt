@@ -1,0 +1,4 @@
+reportlab>=4,<5
+pypdf>=5,<7
+matplotlib>=3.9,<4
+PyMuPDF>=1.26,<2
